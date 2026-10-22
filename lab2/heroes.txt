@@ -1,0 +1,7 @@
+Warrior;Борин;6;40;strength=15
+Warrior;Торин;5;85;strength=16
+Wizard;Борин;18;172;mana=48
+Wizard;Гэндальф;20;120;mana=65
+Bard;Торин;14;94;charisma=12
+Druid;Гримм;15;100;wisdom=17
+Bard;D;10;1;charisma=20
