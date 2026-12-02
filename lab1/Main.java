@@ -552,6 +552,20 @@ public class Main {
             System.out.println();
         }
 
+        // Находим и ищим самое каминистое
+        Decorations current = treasure[0];
+        for (int i = 0; i < treasure.length; i++) {
+            Decorations iterable = treasure[i];
+            if (current.stoneCount <= iterable.stoneCount) {
+                current = iterable;
+            }
+        }
+
+        System.out.println(" Самое каминистое:");
+        current.printInfo();
+        System.out.println();
+
+
         // сравнение пар украшений
         System.out.println(" Сравнение по стоимости камней ");
         treasure[0].compareByStoneCost(treasure[1]);

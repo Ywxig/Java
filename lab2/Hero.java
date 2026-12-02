@@ -1,5 +1,4 @@
 import java.io.PrintWriter;
-import java.util.ArrayList;
 import java.util.Random;
 import java.util.Scanner;
 
@@ -49,13 +48,7 @@ public abstract class Hero {
         out.print(getClass().getSimpleName() + ";" + name + ";" + level + ";" + hp);
     }
 
-    // По умолчанию герой не попадает ни в какие списки;
-    // подклассы переопределяют и добавляют себя куда нужно
-    public void register(ArrayList<Spellcaster> casters, ArrayList<Performer> performers) {
-    }
-
     public abstract String attack();                 // абстрактный метод
-    public abstract String special();                // особое умение героя
 
     public final String info() {                     // final функция
         return name + " (lvl " + level + ", HP " + hp + ")";
