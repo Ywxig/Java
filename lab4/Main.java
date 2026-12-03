@@ -1,8 +1,8 @@
 public class Main {
 
     public static void main(String[] args) {
-        Zhek zhek = new Zhek(4, 5);
-        UsatyyDvornik[][] matrix = zhek.getDvorniki();
+        new Zhek(4, 5);
+        UsatyyDvornik[][] matrix = Zhek.getDvorniki();
 
         System.out.println(" Матрица ЖЭК (усатые дворники) \n");
         printMatrix(matrix);
@@ -19,7 +19,7 @@ public class Main {
         System.out.println("\n Запускаем потоки столбцов (ищут самых молодых) ");
         ColumnThread[] colThreads = new ColumnThread[matrix[0].length];
         for (int j = 0; j < matrix[0].length; j++) {
-            colThreads[j] = new ColumnThread(matrix, j);
+            colThreads[j] = new ColumnThread(j);
             colThreads[j].start();
         }
 
