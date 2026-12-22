@@ -25,7 +25,12 @@ public class Main {
         System.out.println("\n Запускаем потоки столбцов (ищут самых молодых) ");
         ColumnThread[] colThreads = new ColumnThread[matrix[0].length];
         for (int j = 0; j < matrix[0].length; j++) {
-            colThreads[j] = new ColumnThread(matrix, j);
+            // Вырезаем столбец j в отдельный массив — ColumnThread работает с одномерным массивом
+            UsatyyDvornik[] column = new UsatyyDvornik[matrix.length];
+            for (int i = 0; i < matrix.length; i++) {
+                column[i] = matrix[i][j];
+            }
+            colThreads[j] = new ColumnThread(column, j);
             colThreads[j].start();
         }
 
